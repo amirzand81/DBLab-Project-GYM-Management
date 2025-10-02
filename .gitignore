@@ -1,0 +1,4 @@
+Backend/bin/
+Backend/obj/
+Backend/appsettings.json
+React/node_modules/
